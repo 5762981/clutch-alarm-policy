@@ -97,7 +97,7 @@ Global Living Lab Team 5(이하 '운영팀')는 클러치알림(Clutch Alarm) �
 - 애플리케이션 패키지명: com.clutchalarm.app
 - 운영 주체: Global Living Lab Team 5
 - 담당 부서: Global Living Lab Team 5 개발 및 운영팀
-- 문의 이메일: [실제 운영 이메일 입력]
+- 문의 이메일: p08428901\@gmail.com
 
 ## 제9조. 개인정보처리방침 변경
 
