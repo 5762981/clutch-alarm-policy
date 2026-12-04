@@ -22,7 +22,7 @@ Global Living Lab Team 5는 클러치알림(Clutch Alarm) 이용자의 개인정
 
 앱을 삭제하였거나 앱에 접속할 수 없는 경우에도 이메일을 통해 계정 삭제를 요청할 수 있습니다.
 
-- 접수 이메일: gl.livinglab5\@gmail.com
+- 접수 이메일: p08428901\@gmail.com
 - 이메일 제목: 클러치알림 계정 삭제 요청
 - 이메일 내용: 가입한 이메일 주소 및 계정 삭제 요청 의사
 
@@ -74,7 +74,7 @@ Global Living Lab Team 5는 클러치알림(Clutch Alarm) 이용자의 개인정
 
 - 운영 주체: Global Living Lab Team 5
 - 담당 부서: 개발 및 운영팀
-- 문의 이메일: gl.livinglab5\@gmail.com
+- 문의 이메일: p08428901\@gmail.com
 
 자세한 개인정보 처리 내용은 [개인정보처리방침](./)에서 확인하실 수 있습니다.
 
